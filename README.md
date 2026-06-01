@@ -3,8 +3,8 @@ This is the code repository for DPVM-UNet
 
 ## 0. Main Environments
 ```bash
-conda create -n vmunet python=3.8
-conda activate vmunet
+conda create -n dpvmunet python=3.8
+conda activate dpvmunet
 pip install torch==1.13.0 torchvision==0.14.0 torchaudio==0.13.0 --extra-index-url https://download.pytorch.org/whl/cu117
 pip install packaging
 pip install timm==0.4.12
@@ -63,9 +63,9 @@ The .whl files of causal_conv1d and mamba_ssm could be found here. {[Baidu](http
 
 
 
-## 3. Train the VM-UNet
+## 3. Train the DPVM-UNet
 ```bash
-cd VM-UNet
+cd DPVM-UNet
 python train.py  # Train and test DPVM-UNet on the ISIC17 or ISIC18 dataset.
 python train_synapse.py  # Train and test DPVM-UNet on the Synapse dataset.
 ```
@@ -83,7 +83,7 @@ python train_synapse.py  # Train and test DPVM-UNet on the Synapse dataset.
 ## 4. Obtain the outputs
 - After trianing, you could obtain the results in './results/'
 
-## 5. Trained VM-UNet Checkpoint
+## 5. Trained DPVM-UNet Checkpoint
 
-- You can also obtain our trained VM-UNet on ISIC17, ISIC18 and Synapse from [Baidu Netdisk](https://pan.baidu.com/s/1PAWKrSMZ-HFRvk_2E46dbw?pwd=t3sc) 
+- You can also obtain our trained DPVM-UNet on ISIC17, ISIC18 and Synapse from [Baidu Netdisk](https://pan.baidu.com/s/1PAWKrSMZ-HFRvk_2E46dbw?pwd=t3sc) 
 
